@@ -1,0 +1,1 @@
+> 13. Acrobat viewers require only that the header appear somewhere within the first 1024 bytes of the file.
